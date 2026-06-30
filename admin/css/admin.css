@@ -1,0 +1,143 @@
+/**
+ * Dictation English — Admin Styles
+ *
+ * Covers: dashboard cards, meta boxes (audio, transcript, details),
+ * statistics table, settings page.
+ *
+ * @package DictationEnglish
+ */
+
+/* ── Reset & base ─────────────────────────────────────────────────────────── */
+
+.dictation-admin-wrap {
+	max-width: 1200px;
+}
+
+.dictation-admin-wrap h1 {
+	margin-bottom: 1.5rem;
+}
+
+/* ── Dashboard cards ──────────────────────────────────────────────────────── */
+
+.dictation-dashboard-cards {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.25rem;
+	margin: 1.5rem 0 2rem;
+}
+
+.dictation-card {
+	display: flex;
+	flex-direction: column;
+	background: #fff;
+	border: 1px solid #e2e4e7;
+	border-radius: 6px;
+	padding: 1.25rem 1.5rem;
+	min-width: 200px;
+	flex: 1 1 200px;
+	max-width: 300px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, .07);
+	position: relative;
+	overflow: hidden;
+}
+
+.dictation-card-icon {
+	font-size: 2rem;
+	color: #2271b1;
+	margin-bottom: .6rem;
+}
+
+.dictation-card-body h2 {
+	font-size: 2rem;
+	margin: 0 0 .25rem;
+	color: #1d2327;
+}
+
+.dictation-card-body p {
+	margin: 0;
+	color: #50575e;
+	font-size: .875rem;
+}
+
+.dictation-card-link {
+	display: block;
+	margin-top: .75rem;
+	font-size: .8125rem;
+	color: #2271b1;
+	text-decoration: none;
+}
+
+.dictation-card-link:hover { text-decoration: underline; }
+
+/* ── Shortcode help table ─────────────────────────────────────────────────── */
+
+.dictation-shortcode-help {
+	margin-top: 2rem;
+}
+
+.dictation-shortcode-help code {
+	font-size: .9em;
+	background: #f0f0f0;
+	padding: .2em .4em;
+	border-radius: 3px;
+}
+
+/* ── Audio meta box ───────────────────────────────────────────────────────── */
+
+.dictation-audio-wrap {
+	padding: .5rem 0;
+}
+
+#dictation-audio-preview {
+	margin-bottom: 1rem;
+}
+
+#dictation-audio-preview.hidden {
+	display: none;
+}
+
+#dictation-audio-player {
+	display: block;
+	width: 100%;
+	max-width: 500px;
+	margin-bottom: .5rem;
+}
+
+.dictation-audio-info {
+	font-size: .8125rem;
+	color: #50575e;
+	margin: .25rem 0 0;
+}
+
+.dictation-audio-buttons {
+	display: flex;
+	gap: .5rem;
+	flex-wrap: wrap;
+	margin-bottom: .75rem;
+}
+
+/* ── Transcript meta box ──────────────────────────────────────────────────── */
+
+.dictation-transcript-wrap textarea {
+	font-family: monospace;
+	line-height: 1.7;
+	resize: vertical;
+}
+
+.dictation-transcript-wrap .description {
+	margin-top: .4rem;
+	color: #646970;
+	font-size: .8125rem;
+}
+
+/* ── Settings page typography ─────────────────────────────────────────────── */
+
+.dictation-admin-wrap .form-table th {
+	width: 240px;
+}
+
+.dictation-admin-wrap .form-table td label {
+	display: inline-flex;
+	align-items: center;
+	gap: .4rem;
+}
